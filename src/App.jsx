@@ -219,9 +219,9 @@ export default function App() {
           </div>
           <div className="contact-card">
             <p style={styles.contactLabel}>📞 للطلب والحجز</p>
-            <a href="httos://www.snapchat.com/add/tastofnajd" target="_blank" rel="noopener noreferrer" className="contact-card" style={{textDecoration:"none" , display:"block" }} >
-             <p style={styles.contactLabel}> سنابشات </p>
-             <p style={styles.contactValue}>@tastofnajd</p>
+            <a href="httos://wa.me/201009227985" className="contact-card" style={{textDecoration:"none" , display:"block" }} >
+             <p style={styles.contactLabel}> واتساب</p>
+             <p style={styles.contactValue}> 01009227985</p>
             </a>
           </div>
         </div>
