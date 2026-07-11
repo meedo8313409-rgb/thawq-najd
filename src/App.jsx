@@ -211,7 +211,7 @@ export default function App() {
         <div style={styles.contactGrid}>
           <div className="contact-card">
             <p style={styles.contactLabel}>📍 الموقع</p>
-            <p style={styles.contactValue}>الدقي، ميدان سليمان جوهر، الجيزة</p>
+            <p style={styles.contactValue}> شارع 26 يوليو , ميدان لبنان , الجيزة  </p>
           </div>
           <div className="contact-card">
             <p style={styles.contactLabel}>🕐 أوقات الدوام</p>
