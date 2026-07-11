@@ -219,7 +219,7 @@ export default function App() {
           </div>
           <div className="contact-card">
             <p style={styles.contactLabel}>📞 للطلب والحجز</p>
-            <a href="httos://wa.me/201009227985" className="contact-card" style={{textDecoration:"none" , display:"block" }} >
+            <a href="https://wa.me/201009227985" className="contact-card" style={{textDecoration:"none" , display:"block" }} >
              <p style={styles.contactLabel}> واتساب</p>
              <p style={styles.contactValue}> 01009227985</p>
             </a>
